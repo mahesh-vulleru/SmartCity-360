@@ -5,7 +5,7 @@ import { ForgotPasswordPage } from './pages/auth/ForgotPasswordPage';
 import { OtpVerificationPage } from './pages/auth/OtpVerificationPage';
 import { RoleSelectionPage } from './pages/auth/RoleSelectionPage';
 import { AdminLayout } from './components/layout/AdminLayout';
-import { Card } from './components/ui/Card';
+import { OverviewDashboardPage } from './pages/admin/OverviewDashboardPage';
 
 export function App() {
   return (
@@ -17,7 +17,7 @@ export function App() {
         <Route path="/otp-verification" element={<OtpVerificationPage />} />
         <Route path="/role-selection" element={<RoleSelectionPage />} />
         <Route path="/admin" element={<AdminLayout />}>
-          <Route path="overview" element={<Card>Admin Overview Shell</Card>} />
+          <Route path="overview" element={<OverviewDashboardPage />} />
           <Route index element={<Navigate to="overview" replace />} />
         </Route>
         <Route path="*" element={<Navigate to="/login" replace />} />
