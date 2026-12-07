@@ -3,6 +3,9 @@ import { NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom';
 import {
   LayoutDashboard,
   TrafficCone,
+  Trash2,
+  Droplets,
+  MessageSquareWarning,
   Bell,
   Menu,
   X,
@@ -19,6 +22,9 @@ import { Badge } from '../ui/Badge';
 const NAV_ITEMS = [
   { to: '/admin/overview', label: 'City Overview', icon: LayoutDashboard },
   { to: '/admin/traffic', label: 'Traffic & Mobility', icon: TrafficCone },
+  { to: '/admin/waste', label: 'Waste Management', icon: Trash2 },
+  { to: '/admin/water', label: 'Water & Utilities', icon: Droplets },
+  { to: '/admin/complaints', label: 'Citizen Complaints', icon: MessageSquareWarning },
 ];
 
 const NOTIFICATIONS = [
