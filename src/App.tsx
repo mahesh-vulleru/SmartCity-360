@@ -10,6 +10,7 @@ import { TrafficManagementPage } from './pages/admin/TrafficManagementPage';
 import { WasteManagementPage } from './pages/admin/WasteManagementPage';
 import { WaterManagementPage } from './pages/admin/WaterManagementPage';
 import { ComplaintsPage } from './pages/admin/ComplaintsPage';
+import { GisIotPage } from './pages/admin/GisIotPage';
 
 export function App() {
   return (
@@ -26,6 +27,7 @@ export function App() {
           <Route path="waste" element={<WasteManagementPage />} />
           <Route path="water" element={<WaterManagementPage />} />
           <Route path="complaints" element={<ComplaintsPage />} />
+          <Route path="gis-iot" element={<GisIotPage />} />
           <Route index element={<Navigate to="overview" replace />} />
         </Route>
         <Route path="*" element={<Navigate to="/login" replace />} />

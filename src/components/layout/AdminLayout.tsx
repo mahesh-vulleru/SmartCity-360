@@ -6,6 +6,7 @@ import {
   Trash2,
   Droplets,
   MessageSquareWarning,
+  Map,
   Bell,
   Menu,
   X,
@@ -25,6 +26,7 @@ const NAV_ITEMS = [
   { to: '/admin/waste', label: 'Waste Management', icon: Trash2 },
   { to: '/admin/water', label: 'Water & Utilities', icon: Droplets },
   { to: '/admin/complaints', label: 'Citizen Complaints', icon: MessageSquareWarning },
+  { to: '/admin/gis-iot', label: 'GIS & IoT Center', icon: Map },
 ];
 
 const NOTIFICATIONS = [
