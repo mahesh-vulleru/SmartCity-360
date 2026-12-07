@@ -9,6 +9,7 @@ import { OverviewDashboardPage } from './pages/admin/OverviewDashboardPage';
 import { TrafficManagementPage } from './pages/admin/TrafficManagementPage';
 import { WasteManagementPage } from './pages/admin/WasteManagementPage';
 import { WaterManagementPage } from './pages/admin/WaterManagementPage';
+import { ComplaintsPage } from './pages/admin/ComplaintsPage';
 
 export function App() {
   return (
@@ -24,6 +25,7 @@ export function App() {
           <Route path="traffic" element={<TrafficManagementPage />} />
           <Route path="waste" element={<WasteManagementPage />} />
           <Route path="water" element={<WaterManagementPage />} />
+          <Route path="complaints" element={<ComplaintsPage />} />
           <Route index element={<Navigate to="overview" replace />} />
         </Route>
         <Route path="*" element={<Navigate to="/login" replace />} />

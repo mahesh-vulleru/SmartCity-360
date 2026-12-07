@@ -5,6 +5,7 @@ import {
   TrafficCone,
   Trash2,
   Droplets,
+  MessageSquareWarning,
   Bell,
   Menu,
   X,
@@ -23,6 +24,7 @@ const NAV_ITEMS = [
   { to: '/admin/traffic', label: 'Traffic & Mobility', icon: TrafficCone },
   { to: '/admin/waste', label: 'Waste Management', icon: Trash2 },
   { to: '/admin/water', label: 'Water & Utilities', icon: Droplets },
+  { to: '/admin/complaints', label: 'Citizen Complaints', icon: MessageSquareWarning },
 ];
 
 const NOTIFICATIONS = [
