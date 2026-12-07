@@ -6,6 +6,7 @@ import { OtpVerificationPage } from './pages/auth/OtpVerificationPage';
 import { RoleSelectionPage } from './pages/auth/RoleSelectionPage';
 import { AdminLayout } from './components/layout/AdminLayout';
 import { OverviewDashboardPage } from './pages/admin/OverviewDashboardPage';
+import { TrafficManagementPage } from './pages/admin/TrafficManagementPage';
 
 export function App() {
   return (
@@ -18,6 +19,7 @@ export function App() {
         <Route path="/role-selection" element={<RoleSelectionPage />} />
         <Route path="/admin" element={<AdminLayout />}>
           <Route path="overview" element={<OverviewDashboardPage />} />
+          <Route path="traffic" element={<TrafficManagementPage />} />
           <Route index element={<Navigate to="overview" replace />} />
         </Route>
         <Route path="*" element={<Navigate to="/login" replace />} />
