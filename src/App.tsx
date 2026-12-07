@@ -8,6 +8,7 @@ import { AdminLayout } from './components/layout/AdminLayout';
 import { OverviewDashboardPage } from './pages/admin/OverviewDashboardPage';
 import { TrafficManagementPage } from './pages/admin/TrafficManagementPage';
 import { WasteManagementPage } from './pages/admin/WasteManagementPage';
+import { WaterManagementPage } from './pages/admin/WaterManagementPage';
 
 export function App() {
   return (
@@ -22,6 +23,7 @@ export function App() {
           <Route path="overview" element={<OverviewDashboardPage />} />
           <Route path="traffic" element={<TrafficManagementPage />} />
           <Route path="waste" element={<WasteManagementPage />} />
+          <Route path="water" element={<WaterManagementPage />} />
           <Route index element={<Navigate to="overview" replace />} />
         </Route>
         <Route path="*" element={<Navigate to="/login" replace />} />
